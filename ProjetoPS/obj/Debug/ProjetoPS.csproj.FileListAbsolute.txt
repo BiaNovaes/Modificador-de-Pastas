@@ -1,0 +1,12 @@
+c:\users\beatriz.novaes\documents\visual studio 2017\Projects\ProjetoPS\ProjetoPS\bin\Debug\ProjetoPS.exe.config
+c:\users\beatriz.novaes\documents\visual studio 2017\Projects\ProjetoPS\ProjetoPS\bin\Debug\ProjetoPS.exe
+c:\users\beatriz.novaes\documents\visual studio 2017\Projects\ProjetoPS\ProjetoPS\bin\Debug\ProjetoPS.pdb
+c:\users\beatriz.novaes\documents\visual studio 2017\Projects\ProjetoPS\ProjetoPS\obj\Debug\ProjetoPS.csprojResolveAssemblyReference.cache
+c:\users\beatriz.novaes\documents\visual studio 2017\Projects\ProjetoPS\ProjetoPS\obj\Debug\ProjetoPS.exe
+c:\users\beatriz.novaes\documents\visual studio 2017\Projects\ProjetoPS\ProjetoPS\obj\Debug\ProjetoPS.pdb
+C:\Users\beatriz.novaes\OneDrive\Estudos C#\ProjetoPS\ProjetoPS\bin\Debug\ProjetoPS.exe.config
+C:\Users\beatriz.novaes\OneDrive\Estudos C#\ProjetoPS\ProjetoPS\bin\Debug\ProjetoPS.exe
+C:\Users\beatriz.novaes\OneDrive\Estudos C#\ProjetoPS\ProjetoPS\bin\Debug\ProjetoPS.pdb
+C:\Users\beatriz.novaes\OneDrive\Estudos C#\ProjetoPS\ProjetoPS\obj\Debug\ProjetoPS.csprojResolveAssemblyReference.cache
+C:\Users\beatriz.novaes\OneDrive\Estudos C#\ProjetoPS\ProjetoPS\obj\Debug\ProjetoPS.exe
+C:\Users\beatriz.novaes\OneDrive\Estudos C#\ProjetoPS\ProjetoPS\obj\Debug\ProjetoPS.pdb
